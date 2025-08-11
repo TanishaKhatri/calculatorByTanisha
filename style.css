@@ -1,0 +1,72 @@
+.container{
+    text-align: center;
+    
+    width: 50% !important;
+    height: 100vh;
+    
+}
+.for-display{
+    margin-bottom: unset;
+    background: #000;
+    height: 100px;
+}
+.input{
+    height: 60%;
+    width: 85%;
+    background-color: rgb(204, 203, 203);
+    text-align: right;
+    margin-top:20px;
+    border: none;
+    outline: none;
+}
+.inner-cont{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.for-button{
+    gap:10px;
+    margin-bottom:10px;
+}
+.buttons-back{
+    margin-left: 20px;
+    padding: 20px;
+    margin-right: 20px;
+}
+.buttons{
+    width: 95px;
+    height: 45px;
+}
+.buttons-back{
+    background: #252525;
+}
+.for-button{
+    justify-content: center;
+}
+ 
+@media screen and (min-width:320px) and (max-width:568px){
+    .container{
+        margin: unset;
+        width: 100% !important;
+    }
+    .buttons-back{
+        padding: 10px;
+    }
+    .for-button{
+        margin-bottom: 2px !important;
+    }
+    .container{
+        height: 100%
+    }
+}
+@media screen and (min-width:568px) and (max-width:956px){
+    .container{
+        height: 100vh;
+        width: 100%;
+    }
+    .buttons-back{
+        padding-bottom: unset;
+    }
+    .for-button{
+        margin-bottom: 1px !important;
+    }
+}

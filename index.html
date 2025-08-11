@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculator App</title>
+
+    <!-- link for css -->
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <!-- first div for upper display -->
+
+    <div class="container">
+        <div class="inner-cont">
+            <h1 class="heading-section">Calculator App</h1>
+            <p class="for-display rounded-top-4">
+                <input class="input rounded-4" type="text">
+            </p>
+        </div>
+        <div class="buttons-back">
+            <div class="for-button d-flex">
+                <button class="buttons rounded-3">C</button>
+                <button class="buttons rounded-3">%</button>
+                
+            </div>
+            <div class="for-button d-flex">
+                <button class="buttons rounded-3">7</button>
+                <button class="buttons rounded-3">8</button>
+                <button class="buttons rounded-3">9</button>
+                <button class="buttons rounded-3">*</button>
+            </div>
+            <div class="for-button d-flex">
+                <button class="buttons rounded-3">4</button>
+                <button class="buttons rounded-3">5</button>
+                <button class="buttons rounded-3">6</button>
+                <button class="buttons rounded-3">/</button>
+            </div>
+            <div class="for-button d-flex">
+                <button class="buttons rounded-3">1</button>
+                <button class="buttons rounded-3">2</button>
+                <button class="buttons rounded-3">3</button>
+                <button class="buttons rounded-3">-</button>
+            </div>
+            <div class="for-button d-flex">
+                <button class="buttons rounded-3">0</button>
+                <button class="buttons rounded-3">.</button>
+                <button class="buttons rounded-3 bg-warning text-light">=</button>
+                <button class="buttons rounded-3 bg-warning text-light">+</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
